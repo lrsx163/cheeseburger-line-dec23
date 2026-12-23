@@ -6,6 +6,10 @@
 
 Wrap One Minute to Meld: a one-line McDonald's-style cheeseburger recipe — soft plain bun, thin seared beef patty, melted American cheese, pickles, diced onion, ketchup and mustard, wrapped briefly so it steams together. The program writes the 159-character recipe (gate: 1–160 characters) to `/output/entry.txt`.
 
+## Why the wrap matters
+
+The final one-minute wrap is the step most home recipes skip: trapped steam softens the bun, finishes melting the cheese into the patty's crust, and lets the diced onion and pickles warm through, so the sandwich eats as one melded bite instead of stacked layers.
+
 ## Run it
 
 ```sh
